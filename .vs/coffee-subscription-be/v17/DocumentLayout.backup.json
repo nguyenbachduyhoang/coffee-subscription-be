@@ -1,20 +1,7 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\Minh Khoi\\source\\repos\\coffee-subscription-be\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{89E19EBC-A8C9-4F66-B4A5-3BA6F5E45B77}|APIs\\APIs.csproj|c:\\users\\minh khoi\\source\\repos\\coffee-subscription-be\\apis\\apis.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{89E19EBC-A8C9-4F66-B4A5-3BA6F5E45B77}|APIs\\APIs.csproj|solutionrelative:apis\\apis.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{683C1F9A-4937-4F49-9B38-A626BC078775}|Services\\Services.csproj|c:\\users\\minh khoi\\source\\repos\\coffee-subscription-be\\services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{683C1F9A-4937-4F49-9B38-A626BC078775}|Services\\Services.csproj|solutionrelative:services\\services.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4CCD0ABF-5DDA-4BF2-9013-920688EEC31D}|Repositories\\Repositories.csproj|c:\\users\\minh khoi\\source\\repos\\coffee-subscription-be\\repositories\\repositories.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{4CCD0ABF-5DDA-4BF2-9013-920688EEC31D}|Repositories\\Repositories.csproj|solutionrelative:repositories\\repositories.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -22,47 +9,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": -1,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "APIs",
-              "DocumentMoniker": "C:\\Users\\Minh Khoi\\source\\repos\\coffee-subscription-be\\APIs\\APIs.csproj",
-              "RelativeDocumentMoniker": "APIs\\APIs.csproj",
-              "ToolTip": "C:\\Users\\Minh Khoi\\source\\repos\\coffee-subscription-be\\APIs\\APIs.csproj",
-              "RelativeToolTip": "APIs\\APIs.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-14T07:58:08.666Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Services",
-              "DocumentMoniker": "C:\\Users\\Minh Khoi\\source\\repos\\coffee-subscription-be\\Services\\Services.csproj",
-              "RelativeDocumentMoniker": "Services\\Services.csproj",
-              "ToolTip": "C:\\Users\\Minh Khoi\\source\\repos\\coffee-subscription-be\\Services\\Services.csproj",
-              "RelativeToolTip": "Services\\Services.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-14T07:57:55.144Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Repositories",
-              "DocumentMoniker": "C:\\Users\\Minh Khoi\\source\\repos\\coffee-subscription-be\\Repositories\\Repositories.csproj",
-              "RelativeDocumentMoniker": "Repositories\\Repositories.csproj",
-              "ToolTip": "C:\\Users\\Minh Khoi\\source\\repos\\coffee-subscription-be\\Repositories\\Repositories.csproj",
-              "RelativeToolTip": "Repositories\\Repositories.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-08-14T07:56:50.052Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:12:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
